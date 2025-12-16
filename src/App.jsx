@@ -107,7 +107,10 @@ brandLogo: "https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_wit
 const App = () => {
   return (
     <div className='parent'>
-      {jobOpenings.map((elem)=>{ return <Card company={elem.companyName} post={elem.post} tag1={elem.tag} tag2={elem.tag2} pay={elem.pay} brandLogo={elem.brandLogo} location={elem.location} date={elem.datePosted}/>
+      {jobOpenings.map((elem)=>{ 
+<div key={idx}>
+        return <Card company={elem.companyName} post={elem.post} tag1={elem.tag} tag2={elem.tag2} pay={elem.pay} brandLogo={elem.brandLogo} location={elem.location} date={elem.datePosted}/>
+     </div>
       })}
      
     </div>
